@@ -22,17 +22,17 @@
     "facebook": {
       "ok": false,
       "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v20.0//photos",
-      "at": "2026-12-12T17:36:40.325950+00:00"
+      "at": "2026-12-12T18:14:28.093588+00:00"
     },
     "instagram": {
       "ok": false,
       "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v20.0//media",
-      "at": "2026-12-12T17:36:40.375261+00:00"
+      "at": "2026-12-12T18:14:28.116999+00:00"
     },
     "google_business": {
       "ok": false,
       "error": "400 Client Error: Bad Request for url: https://oauth2.googleapis.com/token",
-      "at": "2026-12-12T17:36:40.429461+00:00"
+      "at": "2026-12-12T18:14:28.155591+00:00"
     }
   }
 }
