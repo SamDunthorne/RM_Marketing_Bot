@@ -17,12 +17,12 @@
     "facebook": {
       "ok": false,
       "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v20.0//photos",
-      "at": "2026-12-26T23:35:08.265124+00:00"
+      "at": "2026-12-27T00:27:53.212842+00:00"
     },
     "instagram": {
       "ok": false,
       "error": "400 Client Error: Bad Request for url: https://graph.facebook.com/v20.0//media",
-      "at": "2026-12-26T23:35:08.337038+00:00"
+      "at": "2026-12-27T00:27:53.278643+00:00"
     },
     "google_business": null
   }
